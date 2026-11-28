@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#310e17">
+  <meta name="description" content="اكتشف عطور دار سِراج، من عبق الورد والزعفران إلى عمق العود والصندل. تصفّح المجموعة واختر عطرك.">
+  <meta property="og:title" content="سِراج | دار العطور">
+  <meta property="og:description" content="ست روائح من دار سِراج. اكتشف المجموعة واختر عطرك.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://siraj-parfumerie.mohammed-a-a-alshamr.chatgpt.site/assets/hero.webp">
+  <title>سِراج | دار العطور</title>
+  <link rel="icon" type="image/svg+xml" href="assets/siraj.svg">
+  <link rel="preload" href="assets/naskh.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/hero.webp" as="image" type="image/webp">
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="store.js?v=2" defer></script>
+  <script src="navigation.js" defer></script>
+</head>
+<body id="top">
+  <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="rosette" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="1.65"><path d="M32 2 38.8 16 53.2 10.8 48 25.2 62 32 48 38.8 53.2 53.2 38.8 48 32 62 25.2 48 10.8 53.2 16 38.8 2 32 16 25.2 10.8 10.8 25.2 16Z"/><path d="M32 8 38 22 52 32 38 42 32 56 26 42 12 32 26 22Z"/><path d="M32 16 37 27 48 32 37 37 32 48 27 37 16 32 27 27Z"/></g><path fill="currentColor" d="m32 25 2 5 5 2-5 2-2 5-2-5-5-2 5-2Z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M20 12H4m6 6-6-6 6-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="bag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="m5 8-1 13h16L19 8H5Z"/><path d="M8.5 9V6a3.5 3.5 0 0 1 7 0v3" stroke-linecap="round"/></g></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+  </svg>
+  <a class="skip" href="#collection">انتقل إلى العطور</a>
+  <header class="topbar">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="دار سِراج، الرئيسية">
+        <svg aria-hidden="true" class="brand-mark"><use href="#rosette"/></svg>
+        <span class="wordmark"><span>سِراج</span><small lang="en" dir="ltr">SIRAJ</small></span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="القائمة الرئيسية">
+        <a href="#collection" data-filter="all">العطور</a>
+        <a href="#collection" data-filter="offers">العروض</a>
+        <a href="#about">عن الدار</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="bag-control" data-cart-open aria-label="فتح سلة المشتريات">
+          <svg aria-hidden="true"><use href="#bag"/></svg><span class="bag-word">السلة</span><span data-cart-count>٠</span>
+        </button>
+        <button class="menu-toggle" type="button" aria-label="فتح قائمة التنقل" aria-controls="site-nav" aria-expanded="false">
+          <svg aria-hidden="true"><use href="#menu"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="sahar-heading">
+      <img class="hero-image" src="assets/hero.webp" width="1942" height="809" alt="زجاجة عطر سَحَر بلون العنبر على حجر أحمر إلى جوار الزعفران والعود" fetchpriority="high">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="hero-edition"><span class="fine-line"></span><span>من توقيع الدار</span><span class="edition-number" dir="ltr" lang="fr">Nº 01</span></div>
+          <h1 id="sahar-heading">سَحَر<span lang="en" dir="ltr">SAHAR</span></h1>
+          <p class="hero-heading">دفء الزعفران، ووهج العنبر.</p>
+          <p class="hero-description">نفحات من الزعفران تنساب على الورد الجوري،<br class="desktop-break"> ويطول أثرها بعنبرٍ دافئ.</p>
+          <div class="hero-actions">
+            <a class="hero-primary" href="#collection" data-filter="all">اكتشف المجموعة <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <button class="hero-secondary" type="button" data-product-open="sahar">تفاصيل العطر</button>
+          </div>
+        </div>
+      </div>
+      <div class="hero-spec" dir="ltr" lang="fr"><i></i> EAU DE PARFUM <b>·</b> 100 ML</div>
+    </section>
+    <section class="collection container" id="collection" aria-labelledby="collection-title">
+      <div class="section-heading">
+        <div><div class="section-label" dir="ltr" lang="fr">LA COLLECTION</div><h2 id="collection-title">مجموعة الدار</h2></div>
+        <div class="catalog-count" id="product-count" aria-live="polite"></div>
+      </div>
+      <div class="filter-bar" role="group" aria-label="تصفية العطور حسب القسم">
+        <button type="button" data-filter="all" class="is-active" aria-pressed="true">الكل</button>
+        <button type="button" data-filter="men" aria-pressed="false">رجالي</button>
+        <button type="button" data-filter="women" aria-pressed="false">نسائي</button>
+        <button type="button" data-filter="luxury" aria-pressed="false">العطور الفاخرة</button>
+        <button type="button" data-filter="offers" aria-pressed="false">العروض</button>
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+      <noscript>لعرض العطور واستخدام السلة، فعِّل جافاسكربت في المتصفح.</noscript>
+    </section>
+    <section class="house" id="about" aria-labelledby="house-title">
+      <div class="container house-inner">
+        <div class="house-heading"><div class="section-label" dir="ltr" lang="fr">LA MAISON</div><h2 id="house-title">عن دار سِراج</h2></div>
+        <div class="house-copy"><p>اخترنا اسم «سِراج» لما فيه من ضوء ودفء. وفي عطور الدار شيءٌ منهما، من حمرة الزعفران إلى حلاوة الورد وظلّ خشب الأرز.</p><a href="#collection" data-filter="all">استكشف عطور الدار <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+        <svg class="house-seal" aria-hidden="true"><use href="#rosette"/></svg>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container footer-inner">
+    <div class="footer-brand"><svg aria-hidden="true"><use href="#rosette"/></svg>سِراج <span lang="en">SIRAJ</span></div>
+    <p>متجر تعليمي للعطور <span>·</span> الأسعار بالريال السعودي</p>
+    <a href="#top">العودة للأعلى <span aria-hidden="true">↑</span></a>
+  </div></footer>
+  <dialog id="shop-dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="shop-status" role="status" aria-live="polite"></div>
+</body>
+</html>
